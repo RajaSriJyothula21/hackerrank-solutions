@@ -20,5 +20,5 @@
 
 #### ⏱️ Complexity Analysis
 
-- **Time Complexity:** `O(N)` — *The algorithm performs two linear passes: one to populate the HashMap with N elements and one to iterate through the map entries.*
-- **Space Complexity:** `O(N)` — *The HashMap stores up to N/3 + 1 unique elements from the input array, resulting in linear space usage.*
+- **Time Complexity:** `O(N)` — *The algorithm iterates through the array of size N once to populate the map and then iterates through the map entries, which contains at most N/3 + 1 unique elements.*
+- **Space Complexity:** `O(N)` — *The HashMap stores up to N/3 + 1 unique integers from the input array, requiring linear space relative to the input size.*
